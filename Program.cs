@@ -32,7 +32,6 @@ namespace Collections {
       };
 
       try {
-        Console.Write("Enter the path to the directory where you want to search for .txt files: ");
         directoryPath = Console.ReadLine();
         Console.WriteLine();
 
@@ -52,7 +51,6 @@ namespace Collections {
           stringFiles.Add(directory[count]);
         }
       }
-      
       Console.WriteLine("All .txt files contained in this directory: ");
       for (int count = 0; count < stringFiles.Count; ++count) {
         Console.WriteLine($"- {stringFiles[count]}");
@@ -71,6 +69,7 @@ namespace Collections {
     
     static void Main(string[] args) {
       Program work = new Program();
+      Console.Write("Enter the path to the directory where you want to search for .txt files: ");
       work.newFile();
     }
   }
