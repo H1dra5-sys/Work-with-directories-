@@ -51,6 +51,7 @@ namespace Collections {
           stringFiles.Add(directory[count]);
         }
       }
+
       Console.WriteLine("All .txt files contained in this directory: ");
       for (int count = 0; count < stringFiles.Count; ++count) {
         Console.WriteLine($"- {stringFiles[count]}");
